@@ -6,8 +6,9 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality%3BBackend+Development+%7C+Go+%26+C%23%3BGame+Development+%7C+Godot+Engine%3BAlways+Learning.+Always+Building.)
 
-![SE](https://img.shields.io/badge/FOCUS-Software%20Engineering-38BDF8?style=for-the-badge)" /> 
-<img src="[https://img.shields.io/badge/LOCATION-Philippines-64748B?style=for-the-badge](https://img.shields.io/badge/LOCATION-Philippines-64748B?style=for-the-badge)" /> \<img src="[https://komarev.com/ghpvc/?username=zenshie&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=zenshie\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)" />
+![SE](https://img.shields.io/badge/FOCUS-Software%20Engineering-38BDF8?style=for-the-badge)
+![LP](https://img.shields.io/badge/LOCATION-Philippines-64748B?style=for-the-badge)
+![PV](https://komarev.com/ghpvc/?username=zenshie\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)
 
 </div>
 
