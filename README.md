@@ -64,16 +64,15 @@ I'm passionate about software engineering, backend development, database archite
 
 ## 🎮 Featured Project
 
-### 🚢 SeaTraders
+### 🌊 SeaTraders
 
-An indie game currently in development using Godot Engine.
+An indie game currently in development using **Godot 4** and **GDScript**.
 
-**Technologies:** Godot 4 · GDScript
+- 🎮 Engine: Godot 4
+- 💻 Language: GDScript
+- 🚧 Status: In Development
 
-**Status:** In Development
-
-I'm working on bringing SeaTraders to life, exploring game mechanics, gameplay systems, and interactive experiences.
-
+[View Repository](https://github.com/zenshie/SeaTraders)
 
 
 ## 💡 Development Interests
