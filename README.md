@@ -31,27 +31,27 @@ I enjoy solving real-world problems through programming, designing reliable data
 
 ## ⚡ Technology Stack
 
-\<div align="center">
+<div align="center">
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=go,cs,js,html,css](https://skillicons.dev/icons?i=go,cs,js,html,css)" />
+![GOCSJSHTMLCSS](https://skillicons.dev/icons?i=go,cs,js,html,css)
 
 ### Frameworks & Game Development
 
-\<img src="[https://skillicons.dev/icons?i=dotnet,godot](https://skillicons.dev/icons?i=dotnet,godot)" />
+![GODOT](https://skillicons.dev/icons?i=dotnet,godot)
 
 ### Databases
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
+![postgre_mysql](https://skillicons.dev/icons?i=postgres,mysql)
 
-\<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
+![sql_server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
 
 ### Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,goland](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,goland)" />
+![dev_tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,goland)
 
-\</div>
+</div>
 
 ---
 
