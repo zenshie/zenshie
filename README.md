@@ -54,70 +54,77 @@ I enjoy solving real-world problems through programming, designing reliable data
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">
+  A collection of projects I've built and am currently developing.
+</p>
 
-A collection of software applications, business systems, and game development projects.
-
----
-
-### 🌊 SeaTraders
-**⚓ Indie Game Development**
-
-A Caribbean Age of Sail-inspired trading and naval strategy game developed using Godot 4.
-
-- ⚓ Naval trading and exploration
-- ⚔️ Real-time naval combat
-- 🏴‍☠️ Single-player campaign
-- 🌊 Caribbean-inspired world
-
-`GODOT 4` `GDSCRIPT` `GAME DEVELOPMENT`
-
-🔗 [**Explore SeaTraders Repository →**](https://github.com/zenshie/SeaTraders)
-
----
-
-### 📦 Stockwise Inventory System
-**🏢 Business Management Software**
-
-An inventory management system designed to streamline stock monitoring and business operations.
-
-- 📦 Inventory and stock management
-- 📊 Organized business records
-- 🏢 Business operations management
-
-`HTML` `CSS` `JAVASCRIPT`
-
-🔗 [**Explore Stockwise Repository →**](https://github.com/zenshie/stockwise-inventory-system)
-
----
-
-### 🦷 DentalCare Multi-Branch
-**🏥 Healthcare Management System**
-
-A web-based dental care management demo designed around multi-branch operations.
-
-- 🦷 Dental clinic management
-- 🏥 Multi-branch organization
-- 📋 Centralized management concept
-
-`HTML` `CSS` `JAVASCRIPT`
-
-🔗 [**Explore DentalCare Repository →**](https://github.com/zenshie/dentalcare-multibranch-demo)
-
----
-
-### 🎓 School Grading System
-**📚 Education Management Software**
-
-A web-based school grading system demo focused on organizing academic grading activities.
-
-- 📚 Student grading management
-- 📝 Academic records organization
-- 📊 Grade management
-
-`HTML` `CSS` `JAVASCRIPT`
-
-🔗 [**Explore School Grading Repository →**](https://github.com/zenshie/school-grading-system-demo)
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">⚓ SeaTraders</h3>
+      <p align="center">
+        A Caribbean-inspired trading and naval strategy game featuring real-time naval combat.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white">
+        <img src="https://img.shields.io/badge/Game_Development-181717?style=flat-square">
+      </p>
+      <p align="center">
+        <a href="https://github.com/zenshie/SeaTraders">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">📦 Stockwise Inventory</h3>
+      <p align="center">
+        An inventory management system designed to support business operations and stock tracking.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Inventory-2563EB?style=flat-square">
+        <img src="https://img.shields.io/badge/Business_System-181717?style=flat-square">
+      </p>
+      <p align="center">
+        <a href="https://github.com/zenshie/stockwise-inventory-system">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🦷 DentalCare Multi-Branch</h3>
+      <p align="center">
+        A dental clinic management system demo designed for multi-branch operations.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Healthcare-0D9488?style=flat-square">
+        <img src="https://img.shields.io/badge/Web_System-181717?style=flat-square">
+      </p>
+      <p align="center">
+        <a href="https://github.com/zenshie/dentalcare-multibranch-demo">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🎓 School Grading System</h3>
+      <p align="center">
+        A school grading system demo for managing student grades and academic records.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Education-7C3AED?style=flat-square">
+        <img src="https://img.shields.io/badge/Web_System-181717?style=flat-square">
+      </p>
+      <p align="center">
+        <a href="https://github.com/zenshie/school-grading-system-demo">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
