@@ -165,17 +165,19 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 ---
 
+
 ## 🤝 Let's Connect
 
 <div align="center">
 
 I'm always interested in software development, collaboration, and exciting projects.
 
-<a href="[https://github.com/zenshie](https://github.com/zenshie)">
-![git](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+<a href="https://github.com/zenshie">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
 </div>
+
 
 ---
 
