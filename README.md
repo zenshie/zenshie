@@ -68,6 +68,10 @@ I'm passionate about software engineering, backend development, database archite
 
 An indie game currently in development using **Godot 4** and **GDScript**.
 
+The current build is playable, with additional
+visual improvements, features, and gameplay
+refinements still in progress.
+
 - 🎮 Engine: Godot 4
 - 💻 Language: GDScript
 - 🚧 Status: In Development
