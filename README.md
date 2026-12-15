@@ -37,7 +37,7 @@ I enjoy solving real-world problems through programming, designing reliable data
 
 ## ⚡ Technology Stack
 
-div align="center">
+<div align="center">
 
 ### Programming Languages
 
