@@ -50,7 +50,6 @@ I enjoy solving real-world problems through programming, designing reliable data
 ### Development Tools
 
 ![dev_tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,goland)
-
 </div>
 
 ---
