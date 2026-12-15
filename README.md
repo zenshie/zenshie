@@ -131,31 +131,20 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 ---
 
-### 🎓 School Grading System
-
-**Education Management Demo**
-
-A web-based school grading system project.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[View Repository →](https://github.com/zenshie/school-grading-system-demo)
-
----
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=zenshie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=zenshie\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9)" />
+![stat1](https://github-readme-stats.vercel.app/api?username=zenshie\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zenshie&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=zenshie\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)" />
+![stat2](https://github-readme-stats.vercel.app/api/top-langs/?username=zenshie\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)
 
-\<br/>
+<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=zenshie&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=zenshie\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" />
+![stat3](https://streak-stats.demolab.com?user=zenshie\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" />
 
-\</div>
+</div>
 
 ---
 
