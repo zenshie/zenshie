@@ -95,13 +95,16 @@ An indie game currently in development using **Godot 4** and **GDScript**.
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, collaborating on projects, and exploring opportunities to build useful software.
-
-<p>   
-  <a href="[https://github.com/zenshie](https://github.com/zenshie)">     
-    <img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" />   
-  </a> 
+<p align="left">
+  <a href="https://github.com/zenshie">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:shiezen.tabanao@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
+
+I'm open to software development opportunities, collaborations, and interesting projects.
 
 ---
 
