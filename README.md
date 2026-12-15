@@ -6,8 +6,8 @@ I build digital experiences, develop software solutions, and bring ideas to life
 
 I'm passionate about software engineering, backend development, database architecture, web technologies, and game development. I enjoy building practical applications that solve real-world problems and exploring new technologies along the way.
 
-<p align="center">   
-  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:1D4ED8\&height=3\&section=header)" width="100%" /> 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3&section=header" width="100%" />
 </p>
 
 ## 🚀 About Me
@@ -22,38 +22,38 @@ I'm passionate about software engineering, backend development, database archite
 
 ## 🛠️ Technologies & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-<p>
-  <img src="[https://skillicons.dev/icons?i=go,cs,js,html,css](https://skillicons.dev/icons?i=go,cs,js,html,css)" />
-  <img src="[https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge\&logo=godotengine\&logoColor=white)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,cs,js,html,css" height="45" />
+  <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
 </p>
 
-### Frameworks & Technologies
+### ⚙️ Frameworks & Technologies
 
-<p>   
-  <img src="[https://skillicons.dev/icons?i=godot,dotnet](https://skillicons.dev/icons?i=godot,dotnet)" /> 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=godot,dotnet" height="45" />
 </p>
 
 - Godot Engine
 - .NET / C#
 - Go Backend Development
 
-### Databases
+### 🗄️ Databases
 
-<p>
-  <img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-  <img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" height="45" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 - PostgreSQL
 - MySQL
 - Microsoft SQL Server
 
-### Development Tools
+### 🔧 Development Tools
 
-<p>
-  <img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland](https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,goland" height="45" />
 </p>
 
 - Git & GitHub
@@ -61,7 +61,6 @@ I'm passionate about software engineering, backend development, database archite
 - GoLand
 - Visual Studio Code
 - Docker
-
 
 ## 🎮 Featured Project
 
