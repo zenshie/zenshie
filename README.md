@@ -6,7 +6,9 @@ I build digital experiences, develop software solutions, and bring ideas to life
 
 I'm passionate about software engineering, backend development, database architecture, web technologies, and game development. I enjoy building practical applications that solve real-world problems and exploring new technologies along the way.
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:1D4ED8\&height=3\&section=header)" width="100%" /> \</p>
+<p align="center">   
+  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:1D4ED8\&height=3\&section=header)" width="100%" /> 
+</p>
 
 ## 🚀 About Me
 
@@ -22,14 +24,16 @@ I'm passionate about software engineering, backend development, database archite
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=go,cs,js,html,css](https://skillicons.dev/icons?i=go,cs,js,html,css)" />
-&#x20; \<img src="[https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge\&logo=godotengine\&logoColor=white)" />
-\</p>
+<p>
+  <img src="[https://skillicons.dev/icons?i=go,cs,js,html,css](https://skillicons.dev/icons?i=go,cs,js,html,css)" />
+  <img src="[https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge\&logo=godotengine\&logoColor=white)" />
+</p>
 
 ### Frameworks & Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=godot,dotnet](https://skillicons.dev/icons?i=godot,dotnet)" /> \</p>
+<p>   
+  <img src="[https://skillicons.dev/icons?i=godot,dotnet](https://skillicons.dev/icons?i=godot,dotnet)" /> 
+</p>
 
 - Godot Engine
 - .NET / C#
@@ -37,10 +41,10 @@ I'm passionate about software engineering, backend development, database archite
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
-\</p>
+<p>
+  <img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
+  <img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
+</p>
 
 - PostgreSQL
 - MySQL
@@ -48,9 +52,9 @@ I'm passionate about software engineering, backend development, database archite
 
 ### Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland](https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland)" />
-\</p>
+<p>
+  <img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland](https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,goland)" />
+</p>
 
 - Git & GitHub
 - Visual Studio
@@ -95,14 +99,18 @@ I'm working on bringing SeaTraders to life, exploring game mechanics, gameplay s
 
 I'm interested in connecting with developers, collaborating on projects, and exploring opportunities to build useful software.
 
-\<p>   \<a href="[https://github.com/zenshie](https://github.com/zenshie)">     \<img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p>   
+  <a href="[https://github.com/zenshie](https://github.com/zenshie)">     
+    <img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" />   
+  </a> 
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Build. Create. Improve. Repeat.\</i>
-\</p>
+<p align="center">
+  <i>Build. Create. Improve. Repeat.</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1D4ED8,100:0F172A\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1D4ED8,100:0F172A\&height=100\&section=footer)" width="100%" />
+</p>
