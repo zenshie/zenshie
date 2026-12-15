@@ -54,50 +54,80 @@ I enjoy solving real-world problems through programming, designing reliable data
 
 ---
 
-🚀 Featured Projects
-<table> <tr> <td width="50%">
-🌊 SeaTraders
-Indie Game Development
+## 🚀 Featured Projects
 
-A Caribbean Age of Sail-inspired trading and naval strategy game built with Godot 4.
+A collection of software applications, business systems, and game development projects.
+
+---
+
+### 🌊 SeaTraders
+**⚓ Indie Game Development**
+
+A Caribbean Age of Sail-inspired trading and naval strategy game developed using Godot 4.
+
 - ⚓ Naval trading and exploration
-- 🎮 Real-time naval combat
+- ⚔️ Real-time naval combat
 - 🏴‍☠️ Single-player campaign
-Tech: Godot 4 · GDScript
+- 🌊 Caribbean-inspired world
 
-Explore Repository →
+`GODOT 4` `GDSCRIPT` `GAME DEVELOPMENT`
 
-</td> <td width="50%">
-📦 Stockwise Inventory System
-Business Management Software
+🔗 [**Explore SeaTraders Repository →**](https://github.com/zenshie/SeaTraders)
 
-An inventory management project focused on organizing stock and business operations.
+---
 
-Tech: HTML · CSS · JavaScript
+### 📦 Stockwise Inventory System
+**🏢 Business Management Software**
 
-Explore Repository →
+An inventory management system designed to streamline stock monitoring and business operations.
 
-</td> </tr> <tr> <td width="50%">
-🦷 DentalCare Multi-Branch
-Healthcare Management Demo
+- 📦 Inventory and stock management
+- 📊 Organized business records
+- 🏢 Business operations management
 
-A multi-branch dental care management system project.
+`HTML` `CSS` `JAVASCRIPT`
 
-Tech: HTML · CSS · JavaScript
+🔗 [**Explore Stockwise Repository →**](https://github.com/zenshie/stockwise-inventory-system)
 
-Explore Repository →
+---
 
-</td> <td width="50%">
-🎓 School Grading System
-Education Management Demo
+### 🦷 DentalCare Multi-Branch
+**🏥 Healthcare Management System**
 
-A web-based school grading system project.
+A web-based dental care management demo designed around multi-branch operations.
 
-Tech: HTML · CSS · JavaScript
+- 🦷 Dental clinic management
+- 🏥 Multi-branch organization
+- 📋 Centralized management concept
 
-Explore Repository →
+`HTML` `CSS` `JAVASCRIPT`
 
-</td> </tr> </table>
+🔗 [**Explore DentalCare Repository →**](https://github.com/zenshie/dentalcare-multibranch-demo)
+
+---
+
+### 🎓 School Grading System
+**📚 Education Management Software**
+
+A web-based school grading system demo focused on organizing academic grading activities.
+
+- 📚 Student grading management
+- 📝 Academic records organization
+- 📊 Grade management
+
+`HTML` `CSS` `JAVASCRIPT`
+
+🔗 [**Explore School Grading Repository →**](https://github.com/zenshie/school-grading-system-demo)
+
+---
+
+<div align="center">
+
+**💡 Building practical solutions through code.**
+
+*Every project is another opportunity to learn, create, and improve.*
+
+</div>
 
 ---
 
