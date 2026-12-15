@@ -54,45 +54,50 @@ I enjoy solving real-world problems through programming, designing reliable data
 
 ---
 
-## 🚀 Featured Projects
-
-### 🌊 SeaTraders
-
-**Indie Game Development**
+🚀 Featured Projects
+<table> <tr> <td width="50%">
+🌊 SeaTraders
+Indie Game Development
 
 A Caribbean Age of Sail-inspired trading and naval strategy game built with Godot 4.
-
 - ⚓ Naval trading and exploration
 - 🎮 Real-time naval combat
 - 🏴‍☠️ Single-player campaign
+Tech: Godot 4 · GDScript
 
-**Technologies:** Godot 4 · GDScript
+Explore Repository →
 
-[View SeaTraders Repository →](https://github.com/zenshie/SeaTraders)
-
----
-
-### 📦 Stockwise Inventory System
-
-**Business Management Software**
+</td> <td width="50%">
+📦 Stockwise Inventory System
+Business Management Software
 
 An inventory management project focused on organizing stock and business operations.
 
-**Technologies:** HTML · CSS · JavaScript
+Tech: HTML · CSS · JavaScript
 
-[View Repository →](https://github.com/zenshie/stockwise-inventory-system)
+Explore Repository →
 
----
-
-### 🦷 DentalCare Multi-Branch
-
-**Healthcare Management Demo**
+</td> </tr> <tr> <td width="50%">
+🦷 DentalCare Multi-Branch
+Healthcare Management Demo
 
 A multi-branch dental care management system project.
 
-**Technologies:** HTML · CSS · JavaScript
+Tech: HTML · CSS · JavaScript
 
-[View Repository →](https://github.com/zenshie/dentalcare-multibranch-demo)
+Explore Repository →
+
+</td> <td width="50%">
+🎓 School Grading System
+Education Management Demo
+
+A web-based school grading system project.
+
+Tech: HTML · CSS · JavaScript
+
+Explore Repository →
+
+</td> </tr> </table>
 
 ---
 
