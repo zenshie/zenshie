@@ -142,7 +142,7 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 <br/>
 
-![stat3](https://streak-stats.demolab.com?user=zenshie\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" />
+![stat3](https://streak-stats.demolab.com?user=zenshie\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)"
 
 </div>
 
@@ -150,11 +150,11 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=zenshie&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=zenshie\&bg_color=0D1117\&color=38BDF8\&line=2563EB\&point=FFFFFF\&area=true\&hide_border=true)" />
+![cont](https://github-readme-activity-graph.vercel.app/graph?username=zenshie\&bg_color=0D1117\&color=38BDF8\&line=2563EB\&point=FFFFFF\&area=true\&hide_border=true)
 
-\</div>
+</div>
 
 ---
 
@@ -170,24 +170,24 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
 I'm always interested in software development, collaboration, and exciting projects.
 
-\<a href="[https://github.com/zenshie](https://github.com/zenshie)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-\</a>
+<a href="[https://github.com/zenshie](https://github.com/zenshie)">
+![git](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💙 Build. Create. Improve. Repeat.
 
 *Turning ideas into code, and code into possibilities.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=100\&section=footer)" alt="Footer" />
+![footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=100\&section=footer)
 
-\</div>
+</div>
