@@ -150,11 +150,8 @@ A web-based school grading system demo focused on organizing academic grading ac
 
 ## 📈 Contribution Activity
 
-<div align="center">
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=zenshie&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true)
 
-![cont](https://github-readme-activity-graph.vercel.app/graph?username=zenshie\&bg_color=0D1117\&color=38BDF8\&line=2563EB\&point=FFFFFF\&area=true\&hide_border=true)
-
-</div>
 
 ---
 
