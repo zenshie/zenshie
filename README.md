@@ -20,7 +20,7 @@ I'm a software developer passionate about building practical applications, backe
 
 I enjoy solving real-world problems through programming, designing reliable database architectures, and turning ideas into functional software.
 
-- 💻 Developing backend applications with **Go and C#**
+- 💻 Developing backend applications & API Development with **Go and C#**
 - 🌐 Building web applications using **JavaScript, HTML, and CSS**
 - 🎮 Creating indie games with **Godot Engine**
 - 🗄️ Designing and managing relational databases
