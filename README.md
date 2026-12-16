@@ -109,16 +109,16 @@ I enjoy solving real-world problems through programming, designing reliable data
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🎓 School Grading System</h3>
+      <h3 align="center">🎓 Portfolio Analytics</h3>
       <p align="center">
-        A school grading system demo for managing student grades and academic records.
+         A C# application for portfolio analytics and financial data analysis.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Education-7C3AED?style=flat-square">
         <img src="https://img.shields.io/badge/Web_System-181717?style=flat-square">
       </p>
       <p align="center">
-        <a href="https://github.com/zenshie/school-grading-system-demo">
+        <a href="https://github.com/zenshie/Portfolio-Analytics">
           <strong>View Repository →</strong>
         </a>
       </p>
