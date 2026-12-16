@@ -114,7 +114,7 @@ I enjoy solving real-world problems through programming, designing reliable data
          A C# application for portfolio analytics and financial data analysis.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Education-7C3AED?style=flat-square">
+        <img src="https://img.shields.io/badge/Financial_Analytics-7C3AED?style=flat-square">
         <img src="https://img.shields.io/badge/Web_System-181717?style=flat-square">
       </p>
       <p align="center">
